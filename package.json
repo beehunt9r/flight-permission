@@ -1,0 +1,1 @@
+{"name":"flight-permission","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"node scripts/serve.mjs src","build":"node scripts/build.mjs","preview":"node scripts/serve.mjs dist","test":"node --test"},"engines":{"node":">=22"}}
